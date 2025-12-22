@@ -45,7 +45,7 @@ export default function Countdown({ targetDate }) {
 function TimeBox({ value, label, blue }) {
   return (
     <div className="flex flex-col items-center">
-      <div className="relative w-16 h-16 flex items-center justify-center text-2xl font-bold">
+      <div className={`relative w-10 md:w-16 h-10 md:h-16 flex items-center justify-center text-2xl font-bold`}>
 
         {/* FULL BOTTOM BORDER (with rounded BR corner) */}
         <span
